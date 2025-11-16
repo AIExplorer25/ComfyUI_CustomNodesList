@@ -1,0 +1,7 @@
+https://github.com/AIExplorer25/ComfyUI_HuggingfaceHelper.git
+https://github.com/AIExplorer25/ComfyUI_ImageCaptioner.git
+https://github.com/chflame163/ComfyUI_LayerStyle.git
+https://github.com/wildminder/ComfyUI-Chatterbox.git
+https://github.com/crystian/ComfyUI-Crystools.git
+https://github.com/kijai/ComfyUI-KJNodes.git
+https://github.com/rgthree/rgthree-comfy.git
